@@ -4,6 +4,7 @@
 *.pyc
 *.swp
 .DS_Store
+Thumbs.db
 .atom/
 .build/
 .buildlog/
@@ -11,6 +12,12 @@
 .svn/
 .swiftpm/
 migrate_working_dir/
+
+# Secrets / local environment
+.env
+.env.*
+*.keystore
+key.properties
 
 # IntelliJ related
 *.iml
@@ -27,6 +34,7 @@ migrate_working_dir/
 **/doc/api/
 **/ios/Flutter/.last_build_id
 .dart_tool/
+.flutter-plugins
 .flutter-plugins-dependencies
 .pub-cache/
 .pub/
